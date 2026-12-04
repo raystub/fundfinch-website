@@ -190,3 +190,8 @@ footer a:hover { color: var(--ink); }
   footer .wrap { flex-direction: column; align-items: flex-start; }
 }
 footer nav a { white-space: nowrap; }
+
+.story blockquote { margin: 8px 0 0; max-width: 760px; padding: 26px 30px; background: var(--card, #151b2b); border-left: 5px solid var(--primary); border-radius: 0 16px 16px 0; }
+.story blockquote p { margin: 0 0 12px; font-size: 18px; line-height: 1.65; color: var(--ink); }
+.story cite { font-style: normal; font-weight: 800; color: var(--sub); font-size: 15px; }
+.story cite::before { content: "— "; }
