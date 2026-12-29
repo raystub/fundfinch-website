@@ -195,3 +195,14 @@ footer nav a { white-space: nowrap; }
 .story blockquote p { margin: 0 0 12px; font-size: 18px; line-height: 1.65; color: var(--ink); }
 .story cite { font-style: normal; font-weight: 800; color: var(--sub); font-size: 15px; }
 .story cite::before { content: "— "; }
+
+/* the three plans, side by side and equal */
+.price-tiles { list-style: none; margin: 10px 0 14px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.price-tiles li { margin: 0; padding: 14px 6px; text-align: center; border-radius: 14px; display: grid; gap: 3px; justify-items: center; align-content: start; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); }
+.price-tiles li::before { content: none; }
+.price-tiles .t { font-size: 14px; font-weight: 700; color: var(--ink); }
+.price-tiles strong { font-size: clamp(21px, 2.3vw, 27px); line-height: 1.15; letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; font-family: var(--display); font-weight: 700; }
+.price-tiles .s { font-size: 14px; color: var(--sub); }
+.price-tiles .n { font-size: 13px; font-weight: 700; color: var(--sub); }
+.price-tiles .save { color: #2DD4BF; }
+@media (max-width: 430px) { .price-tiles { gap: 7px; } .price-tiles li { padding: 12px 3px; } .price-tiles strong { font-size: 20px; } .price-tiles .n { font-size: 12px; } }
