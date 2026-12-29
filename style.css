@@ -206,3 +206,5 @@ footer nav a { white-space: nowrap; }
 .price-tiles .n { font-size: 13px; font-weight: 700; color: var(--sub); }
 .price-tiles .save { color: #2DD4BF; }
 @media (max-width: 430px) { .price-tiles { gap: 7px; } .price-tiles li { padding: 12px 3px; } .price-tiles strong { font-size: 20px; } .price-tiles .n { font-size: 12px; } }
+
+.lifetime-note { max-width: 65ch; margin-top: 22px; font-size: 16px; line-height: 1.6; }
